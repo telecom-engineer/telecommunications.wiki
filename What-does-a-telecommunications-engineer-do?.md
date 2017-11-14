@@ -7,4 +7,4 @@ Telecoms engineers introduce, test and repair interchanges systems. This incorpo
 · Introducing portable and static receiving wires on structures or poles 
 · Planning, building and testing media communications parts and hardware.  
 
-Read more about 
+Read more about [telecom engineer job description](https://www.fieldengineer.com/blogs/telecom-engineer-job-description/)
