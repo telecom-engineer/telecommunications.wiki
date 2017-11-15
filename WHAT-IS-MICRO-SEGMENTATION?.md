@@ -9,4 +9,4 @@ Overlay model – usually uses a type of software or agent within every host, in
 Third-party model – mainly based on a virtual firewall presented by third-party firewall vendors. They include Huawei, Sophos, SonicWall, Palo Alto, Juniper, Fortinet, Checkpoint, and Cisco.
 Native model – makes use of included or inherent capabilities provided within various areas such as infrastructure, operating hypervisor/system, IaaS, or virtualization platform.
 
-Read more about (micro segmentation)[https://www.fieldengineer.com/blogs/what-is-micro-segmentation/]
+Read more about [micro segmentation](https://www.fieldengineer.com/blogs/what-is-micro-segmentation/)
