@@ -1,5 +1,7 @@
 Basic understanding [telecommunication network](https://www.fieldengineer.com)
+
 Description
+
 Network Management is a piece of Operations Support Systems that is utilized to screen, measure and advance the execution of a telecom network. It includes exercises like: 
 
 •	Monitoring gadgets in the system 
